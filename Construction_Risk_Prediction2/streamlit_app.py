@@ -12,8 +12,10 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-BASE_DIR = Path(r"C:\Users\yasme\Desktop\Construction_Risk_Prediction2")
+BASE_DIR = Path(__file__).resolve().parent
+
 MODEL_PATH = BASE_DIR / "Models" / "random_forest_risk_model.pkl"
+
 DATA_PATH = BASE_DIR / "Dataset" / "bim_ai_civil_engineering_dataset.csv"
 
 selected_features = [
